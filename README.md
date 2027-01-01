@@ -44,6 +44,7 @@
 - [rqt_graph](http://wiki.ros.org/rqt_graph) - ROS 节点图可视化
 - [PlotJuggler](https://www.plotjuggler.io/) - 时间序列可视化
 - [Webots](https://cyberbotics.com/) - 机器人仿真器
+- [BotsTest AI Lab](https://ai.botstest.com/) - 免费免安装浏览器端 3D 机器人仿真实验室，内置 74 款官方 MuJoCo Menagerie 机器人模型、35 个 3D 场景、41 项三级任务与 PID/LQR/MPC/ADRC 闭环控制器。
 
 ## 机器人和硬件
 - [Turtlebot](https://www.turtlebot.com/)
